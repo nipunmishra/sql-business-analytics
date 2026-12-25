@@ -1,0 +1,10 @@
+channel,category,net_revenue,category_rank,channel_share_pct
+App,Home,628200,1,35.71
+App,Electronics,612800,2,34.83
+App,Fashion,518380,3,29.46
+Store,Fashion,709460,1,36.66
+Store,Electronics,656860,2,33.94
+Store,Home,568880,3,29.4
+Web,Home,702160,1,38.43
+Web,Electronics,589260,2,32.25
+Web,Fashion,535700,3,29.32
